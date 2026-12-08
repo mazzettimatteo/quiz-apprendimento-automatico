@@ -1416,7 +1416,7 @@
   },
   {
     "numero_domanda": "29",
-    "domanda": "Selezionare al sentenza ERRATA relativa alle Transposed Convolutions",
+    "domanda": "Selezionare la sentenza ERRATA relativa alle Transposed Convolutions",
     "risposte_possibili": [
       "Possono essere interpretate come convoluzioni normali con stride sub-unitario",
       "Sono prevalentemente utilizzate in architetture per Image-to-Image processing, come autoencoders o U-Nets",
@@ -3207,7 +3207,7 @@
   {
     "data_esame": "2024-01-18",
     "numero_domanda": "26",
-    "domanda": "Selezionare al sentenza ERRATA relativa alle Transposed Convolutions",
+    "domanda": "Selezionare la sentenza ERRATA relativa alle Transposed Convolutions",
     "risposte_possibili": [
       "Possono essere interpretate come convoluzioni normali con stride sub-unitario",
       "Sono prevalentemente utilizzate in architetture per Image-to-Image processing, come autoencoders o U-Nets",
@@ -4523,7 +4523,7 @@
   {
     "data_esame": "2025-01-20",
     "numero_domanda": "25",
-    "domanda": "Selezione al sentenza corretta relativa alle Transposed Convolutions",
+    "domanda": "Selezione la sentenza corretta relativa alle Transposed Convolutions",
     "risposte_possibili": [
       "Sono prevalentemente utilizzate in architetture per classificazione di immagini",
       "Sono essenzialmente equivalenti alla applicazione di un livello di downsampling seguito da una convoluzione normale",
