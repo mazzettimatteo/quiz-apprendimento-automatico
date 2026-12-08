@@ -1941,11 +1941,11 @@
     "risposte_possibili": [
       "E' frequentemente utilizzata come misura di similutide tra bounding boxes",
       "Restituisce un valore nel range [0,1]",
-      "Non è una funzione summetrica dei suoi input",
+      "Non è una funzione simmetrica dei suoi input",
       "E' una metrica principalmente utilizzata nel campo della Object Detection"
     ],
     "risposte_corrette": [
-      "Non è una funzione summetrica dei suoi input"
+      "Non è una funzione simmetrica dei suoi input"
     ],
     "origine": "moodle_testuale",
     "revisione": "automatica",
